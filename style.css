@@ -1,0 +1,107 @@
+/* ===== COLOR VARIABLES ===== */
+:root {
+  --primary: #04053f;   /* Indigo */
+  --secondary: #32031b; /* Pink */
+  --accent: #0b4320;    /* Green */
+  --warning: #d4931b;   /* Amber */
+  --danger: #2e0404;    /* Red */
+  --dark: #050e22;
+  --light: #cab40f;
+}
+
+/* ===== BODY UPGRADE ===== */
+body {
+  background: radial-gradient(circle at top, #010922, #720a44);
+}
+
+/* ===== NAVBAR COLOR BOOST ===== */
+.navbar {
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+  box-shadow: 0 8px 25px rgba(3, 3, 33, 0.4);
+}
+
+.navbar h1 {
+  color: #9c1313;
+}
+
+.navbar ul li a {
+  position: relative;
+}
+
+.navbar ul li a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 3px;
+  background: var(--warning);
+  left: 0;
+  bottom: -6px;
+  transition: 0.3s;
+}
+
+.navbar ul li a:hover::after {
+  width: 100%;
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+  background: linear-gradient(135deg,
+    #0e0f71,
+    #06610b,
+    #4f0429
+  );
+  background-size: 300% 300%;
+  animation: heroMove 8s ease infinite;
+}
+
+@keyframes heroMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ===== PRODUCT CARDS ===== */
+.product-card {
+  border: 2px solid transparent;
+  background:
+    linear-gradient(#fff, #fff) padding-box,
+    linear-gradient(135deg, var(--primary), var(--secondary)) border-box;
+}
+
+.product-card:hover {
+  border-color: transparent;
+}
+
+/* ===== PRICE TAG ===== */
+.price {
+  background: linear-gradient(90deg, var(--accent), var(--warning));
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 20px;
+  display: inline-block;
+}
+
+/* ===== BUTTON COLOR EFFECT ===== */
+.btn-primary {
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, var(--secondary), var(--primary));
+}
+
+.btn-danger {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+}
+
+/* ===== AUTH FORMS ===== */
+.auth-container {
+  background: linear-gradient(135deg, #ffffff, #eef2ff);
+  border-left: 6px solid var(--primary);
+}
+
+.auth-container input:focus {
+  outline: none;
+  border-color: var(--secondary);
+  box-shadow: 0 0 0 3px rgba(210, 13, 111, 0.2)
+}
